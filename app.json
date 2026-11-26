@@ -1,0 +1,33 @@
+{
+  "id": "kong-gateway",
+  "recipe": "kong-gateway-v1",
+  "version": "3.9.5.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-kong-gateway#readme",
+  "official": "https://github.com/Kong/kong",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Kong Gateway",
+      "auth": "Kong contributors",
+      "descript": "Route and manage HTTP API traffic with the database-free Kong gateway.",
+      "important": "Proxy binds to NAS loopback port 19182. Manage routes in the declarative configuration volume.",
+      "release_note": "First TOS release with declarative routes and an offline sample."
+    },
+    "zh-cn": {
+      "name": "Kong Gateway",
+      "auth": "Kong 贡献者",
+      "descript": "用无需数据库的 Kong 网关路由和管理 HTTP API 流量。",
+      "important": "代理绑定 NAS 本机回环端口 19182。路由保存在 Docker 配置卷中。",
+      "release_note": "首次发布 TOS 版本，支持声明式路由和离线示例。"
+    },
+    "zh-hk": {
+      "name": "Kong Gateway",
+      "auth": "Kong 貢獻者",
+      "descript": "使用無需資料庫的 Kong 閘道管理和路由 HTTP API 流量。",
+      "important": "代理綁定 NAS 本機回環連接埠 19182。路由儲存在 Docker 設定卷。",
+      "release_note": "首次發佈 TOS 版本，支援宣告式路由和離線範例。"
+    }
+  }
+}

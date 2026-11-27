@@ -1,10 +1,10 @@
 # Kong Gateway on TOS privacy policy
 
-The NAS administrator operates the gateway and manages the Docker volume, traffic routing, access logs, and backups.
+The NAS administrator operates the gateway and manages the application data directory, traffic routing, access logs, and backups.
 
 ## Processing and storage
 
-The gateway processes the HTTP requests and responses it proxies, which can include addresses, bodies, query parameters, headers and credentials. It stores routing and plugin configuration in the Docker volume mounted at `/config`. Its logs can record requests and responses, including client addresses and request paths.
+The gateway processes the HTTP requests and responses it proxies, which can include addresses, bodies, query parameters, headers and credentials. It stores routing and plugin configuration in the application data directory mounted at `/config`. After reinstalling from 3.9.5.1, the initializer can copy the existing configuration from the old Docker volume. Its logs can record requests and responses, including client addresses and request paths.
 
 ## Sharing and external services
 

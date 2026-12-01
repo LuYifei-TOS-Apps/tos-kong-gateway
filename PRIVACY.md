@@ -8,8 +8,8 @@ The gateway processes the HTTP requests and responses it proxies, which can incl
 
 ## Sharing and external services
 
-Kong forwards requests to endpoints defined by the administrator. Plugins and upstreams can process request data according to their settings. The initial sample responds locally. The package disables anonymous reporting, binds the gateway to the NAS loopback port, and disables the Admin API. Installation and updates can contact the TOS platform, GitHub Releases, and Docker Hub.
+Kong forwards requests to upstreams selected by the NAS administrator. The destination, data forwarded, and any additional recipients depend on configured routes and plugins. The initial sample responds without contacting an upstream. The package disables anonymous reporting, publishes the proxy port, and uses the image's default Admin API listener. Installation and updates can contact the TOS platform, GitHub Releases, and Docker Hub.
 
 ## Retention and data requests
 
-The NAS administrator controls gateway logs and configuration, including retention, access, and backups. Stop the service and confirm the relevant app volume and TOS reinstall options before removing the configuration. Direct packaging questions to this repository's issue tracker and omit credentials, private upstream names, and unredacted request logs.
+Kong keeps the declarative configuration until the administrator replaces it or removes the app data. The Docker logging driver on the NAS controls how long container logs are kept and when they rotate. The administrator sets access rules for the gateway and its management interface, and controls access to the application data and backups. To inspect, correct, or delete configuration or request data, contact the NAS administrator. They can review route settings in `/config/kong.yml` and handle log records through the NAS logging and backup configuration. Direct packaging questions to this repository's issue tracker. Omit credentials, private upstream names, and unredacted request logs from public reports.

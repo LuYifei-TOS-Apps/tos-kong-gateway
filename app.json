@@ -1,7 +1,7 @@
 {
   "id": "kong-gateway",
-  "recipe": "kong-gateway-v2",
-  "version": "3.9.5.2",
+  "recipe": "kong-gateway-v3",
+  "version": "3.9.5.3",
   "publisher": "Lu Yifei",
   "help": "https://github.com/LuYifei-TOS-Apps/tos-kong-gateway#readme",
   "official": "https://github.com/Kong/kong",
@@ -12,22 +12,22 @@
       "name": "Kong Gateway",
       "auth": "Kong contributors",
       "descript": "Route and manage HTTP API traffic with the database-free Kong gateway.",
-      "important": "Proxy binds to NAS loopback port 19182. Manage routes in the declarative configuration file.",
-      "release_note": "Initialize the gateway without root and preserve existing declarative routes."
+      "important": "The proxy is available on NAS port 19182. See the usage guide for route configuration and Admin API access.",
+      "release_note": "Fix App Center port mapping and restore Kong's Admin API listener."
     },
     "zh-cn": {
       "name": "Kong Gateway",
       "auth": "Kong 贡献者",
       "descript": "用无需数据库的 Kong 网关路由和管理 HTTP API 流量。",
-      "important": "代理绑定 NAS 本机回环端口 19182。路由保存在应用配置文件中。",
-      "release_note": "以非 root 身份初始化网关，并保留现有声明式路由。"
+      "important": "代理使用 NAS 端口 19182。路由配置和管理 API 的访问方式见使用说明。",
+      "release_note": "修复应用中心的端口映射，恢复 Kong 管理 API 监听。"
     },
     "zh-hk": {
       "name": "Kong Gateway",
       "auth": "Kong 貢獻者",
       "descript": "使用無需資料庫的 Kong 閘道管理和路由 HTTP API 流量。",
-      "important": "代理綁定 NAS 本機回環連接埠 19182。路由儲存在應用設定檔。",
-      "release_note": "以非 root 身份初始化閘道，並保留現有宣告式路由。"
+      "important": "代理使用 NAS 連接埠 19182。路由設定和管理 API 的存取方式見使用說明。",
+      "release_note": "修正應用中心的連接埠對應，恢復 Kong 管理 API 監聽。"
     }
   }
 }
